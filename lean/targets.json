@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011948-AB35-SuperlinearUnitDistancesBetweenDisjointConvexTranslates",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "18fbb7e14b5ee0b3a856297169f376c39f8e8d5e0a0dbdcd67bd36796ff3300d",
+      "source": {
+        "revision": "e03bc776671cf99ee4ee2d2c479585de6a0c2b94",
+        "path": "README.md",
+        "sha256": "e5b986e92b84d7eab77b7b64087e7db9d0a1c63f5f40a0c9549c0d03d6318966",
+        "authors": [
+          "Paul Erdős",
+          "János Pach"
+        ],
+        "locator": "Erdős Problems 956, problem text, final clause beginning “in particular, prove that there exists a constant”. Valtr, The unit-distance problem for convex sets, printed p. 985, Conjecture 1.",
+        "prior_credit": "Erdős and Pach posed the lower-bound question and proved the four-thirds-power upper bound. Valtr announced the matching order in 2005, including for centrally symmetric translates. A note dated 27 April 2026 gives a matching lower-bound construction using Valtr’s parabolic-grid method."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a real constant $c>0$ such that $h(n)>n^{1+c}$ for all sufficiently large $n$? Equivalently, for every sufficiently large $n$ there is an admissible packing with more than $n^{1+c}$ unit-distance pairs, with the same $c$ for all those $n$.",
+          "title": "Erdős–Pach conjecture on superlinear unit-distance counts for disjoint convex translates",
+          "value": "The formal statement fixes a single positive exponent for all sufficiently large packing sizes and leaves the common convex set free to vary with the size."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $c>0$，使得对所有充分大的 $n$ 都有 $h(n)>n^{1+c}$？等价地，每个充分大的 $n$ 都存在一个允许构型，其单位距离对数严格大于 $n^{1+c}$，且这些 $n$ 共用同一个 $c$。",
+          "title": "Erdős–Pach 关于不交凸集平移副本间单位距离对数超线性增长的猜想",
+          "value": "形式化明确要求同一个正指数适用于所有充分大的构型规模，并允许公共凸集随规模变化。"
+        }
+      }
+    }
+  }
 }
